@@ -8,5 +8,4 @@ port() {
 }
 alias lower="awk '{print tolower(\$0)}'"
 alias iex='iex --erl "-kernel shell_history enabled"'
-export PATH="/usr/local/sbin:/Users/llxff/.asdf/installs/rust/nightly/bin:$PATH"
 ```
